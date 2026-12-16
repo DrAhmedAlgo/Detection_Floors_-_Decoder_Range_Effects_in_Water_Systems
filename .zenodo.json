@@ -1,0 +1,16 @@
+{
+  "title": "Code for: Output Range, Not Recurrence: What Training-Data Poisoning Takes from a Hybrid Anomaly Detector for Water Treatment",
+  "upload_type": "software",
+  "version": "2.0",
+  "description": "Scripts, result files and a table-and-figure generator for the article 'Output Range, Not Recurrence: What Training-Data Poisoning Takes from a Hybrid Anomaly Detector for Water Treatment' (submitted to Sensors). The SWaT and WADI data sets are not included; they are distributed by iTrust, Singapore University of Technology and Design. Every table and figure of the article can be regenerated from the included result files without the data sets.",
+  "creators": [
+    {"name": "Algogandi, Ahmed Khalid", "affiliation": "King Abdulaziz University", "orcid": "0009-0003-6715-6800"},
+    {"name": "Monowar, Muhammad Mostafa", "affiliation": "King Abdulaziz University", "orcid": "0000-0003-2822-2572"},
+    {"name": "Mosli, Rayan H.", "affiliation": "King Abdulaziz University"},
+    {"name": "Alharbi, Khalid", "affiliation": "King Abdulaziz University"}
+  ],
+  "license": "MIT",
+  "keywords": ["anomaly detection", "data poisoning", "industrial control systems", "physics-based detection",
+               "autoencoder", "water treatment", "SWaT", "WADI"],
+  "access_right": "open"
+}

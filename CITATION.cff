@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Output Range, Not Recurrence: What Training-Data Poisoning Takes from a Hybrid Anomaly Detector for Water Treatment"
+type: software
+version: "2.0"
+date-released: "2026-12-03"
+authors:
+  - family-names: Algogandi
+    given-names: Ahmed Khalid
+    affiliation: "Department of Information Technology, Faculty of Computing and Information Technology, King Abdulaziz University, Jeddah, Saudi Arabia"
+    orcid: "https://orcid.org/0009-0003-6715-6800"
+  - family-names: Monowar
+    given-names: Muhammad Mostafa
+    affiliation: "Department of Information Technology, Faculty of Computing and Information Technology, King Abdulaziz University, Jeddah, Saudi Arabia"
+    orcid: "https://orcid.org/0000-0003-2822-2572"
+  - family-names: Mosli
+    given-names: Rayan H.
+    affiliation: "Department of Information Technology, Faculty of Computing and Information Technology, King Abdulaziz University, Jeddah, Saudi Arabia"
+  - family-names: Alharbi
+    given-names: Khalid
+    affiliation: "Department of Information Technology, Faculty of Computing and Information Technology, King Abdulaziz University, Jeddah, Saudi Arabia"
+license: MIT
+keywords:
+  - anomaly detection
+  - data poisoning
+  - industrial control systems
+  - physics-based detection
+  - autoencoder
+  - water treatment
+  - SWaT
+preferred-citation:
+  type: article
+  title: "Output Range, Not Recurrence: What Training-Data Poisoning Takes from a Hybrid Anomaly Detector for Water Treatment"
+  authors:
+    - family-names: Algogandi
+      given-names: Ahmed Khalid
+    - family-names: Monowar
+      given-names: Muhammad Mostafa
+    - family-names: Mosli
+      given-names: Rayan H.
+    - family-names: Alharbi
+      given-names: Khalid
+  journal: "Sensors"
+  year: 2026
+  status: submitted
